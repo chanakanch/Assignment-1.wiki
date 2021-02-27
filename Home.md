@@ -1,4 +1,4 @@
-** วิธีการติดตั้ง Jenkins**
+**วิธีการติดตั้ง Jenkins**
 
 1. ดาวน์โหลด jdk-11.0.10
 
@@ -54,15 +54,15 @@
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/13.png)
 
-13. กด Save and Continue
-
+13. กด Save and Finish
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/14.png)
 
 14. กด start และสามารถเริ่มใช้งาน Jenkins ได้
 
+
 **(1) Jenkins สามารถ Pull code จาก GitHub ได้**
 
-1. เข้ามาที่หน้าเว็บ jenkins แล้วทำการเลือก Create Job
+1. เข้ามาที่หน้าเว็บ jenkins แล้วทำการเลือก Create a Job
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/16.png)
 
@@ -94,9 +94,8 @@
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/23.png)
 
-9. เมื่อเข้ามาดูใน Workspace ก็จะเห็นไฟล์ที่อยู่ภายใน Github ที่เราได้ใส่ไป
+9. เมื่อเข้าดูใน Workspace ก็จะเห็นไฟล์ที่อยู่ภายใน Github ที่เราได้ใส่ไป
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/24.png
 
 **(2) Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ**
 

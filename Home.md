@@ -17,7 +17,6 @@
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/4.png)
 
 
-
 5. กด Test Port
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/5.png)
@@ -59,6 +58,8 @@
 
 14. กด start และสามารถเริ่มใช้งาน Jenkins ได้
 
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/15.png)
+
 
 **(1) Jenkins สามารถ Pull code จาก GitHub ได้**
 
@@ -96,6 +97,8 @@
 
 9. เมื่อเข้าดูใน Workspace ก็จะเห็นไฟล์ที่อยู่ภายใน Github ที่เราได้ใส่ไป
 
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/24.png)
+
 
 **(2) Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ**
 
@@ -105,25 +108,27 @@
 
 2. สามารถตรวจสอบได้ว่าติดตั้งสำเร็จแล้ว
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/26.png
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/26.png)
 
 3. ทำการสร้าง New Item โดยตั้งชื่อตามต้องการ โดยเลือกเป็น Freestyle project
 
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/36.PNG)
+
 4. ไปที่ Configure แล้วมาที่ Build จากนั้นเลือก Execute Python script และใส่คำสั่ง test
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/29.png
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/29.png)
 
-5. ไปที่ Build Now และเข้าดูใน Console Output
+5. ไปที่ Build Now และสามารถดูผลรันได้จาก Console Output
 
 **(3) Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้**
 
 1. เข้าไปที่  Manage Jenkins ทำการ download  Robotframework
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/30.png
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/30.png)
 
 2. ทำการสร้าง New Item โดยตั้งชื่อตามต้องการ โดยเลือกเป็น Freestyle project
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/31.png
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/31.png)
 
 3. ทำการเชื่อมต่อกับ Github ดึง Script ที่เขียนไว้มาใช้งาน
 
@@ -131,7 +136,14 @@ https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/31.png
 
 4. เลือก Publish Robot Framework Test Results เพื่อตั้งค่าผลลัพธ์
 
-https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/34.png
+![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/34.png)
+
+5. ไปที่ Build now และสามารถดูผลรันได้จาก Console Output
+
+
+
+
+
 
 
 

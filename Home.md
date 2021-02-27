@@ -91,7 +91,7 @@
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/22.png)
 
-8. สามารถเข้าไปดูการทำงานได้ที่ Console Output
+8. สามารถเข้าไปดูผลการทำงานได้ที่ Console Output
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/23.png)
 
@@ -118,7 +118,7 @@
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/29.png)
 
-5. ไปที่ Build Now และสามารถดูผลรันได้จาก Console Output
+5. ไปที่ Build Now และสามารถดูผลการทำงานได้ที่ Console Output
 
 **(3) Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้**
 
@@ -138,7 +138,7 @@
 
 ![](https://github.com/chanakanch/Assignment-1/blob/main/image_jenkins/34.png)
 
-5. ไปที่ Build now และสามารถดูผลรันได้จาก Console Output
+5. ไปที่ Build now และสามารถดูผลการทำงานได้ที่ Console Output
 
 
 
